@@ -1,0 +1,6 @@
+{
+  "name": "Flashcard Maker",
+  "description": "An interactive study tool that generates custom flashcards from topics, text notes, images, or PDFs using the Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
