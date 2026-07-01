@@ -1,20 +1,39 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 📚 AI Flashcard Maker
 
-# Run and deploy your AI Studio app
+An AI-powered flashcard generator that creates study flashcards from topics, text, images, and PDF files using the Google Gemini API.
 
-This contains everything you need to run your app locally.
+## ✨ Features
 
-View your app in AI Studio: https://ai.studio/apps/2504aded-07b4-44b5-b337-f00fa0c33493
+- Generate flashcards from a topic
+- Generate flashcards from notes
+- Generate flashcards from images
+- Generate flashcards from PDF files
+- Flip flashcards
+- Responsive design
 
-## Run Locally
+## 🛠️ Tech Stack
 
-**Prerequisites:**  Node.js
+- React + Vite
+- Tailwind CSS
+- Node.js
+- Express.js
+- Google Gemini API
 
+## 🚀 Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+npm run dev
+```
+
+## 🔑 Environment Variables
+
+Create a `.env` file and add:
+
+```env
+GEMINI_API_KEY=your_api_key_here
+```
+
+## 👨‍💻 Author
+
+Manjeet Singh
