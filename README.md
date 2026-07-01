@@ -37,3 +37,17 @@ GEMINI_API_KEY=your_api_key_here
 ## 👨‍💻 Author
 
 Manjeet Singh
+
+## 📸 Screenshots
+
+### 🏠 Home Page
+
+![Home](screenshots/home.png)
+
+### 📚 Flashcards
+
+![Flashcards](screenshots/flashcards.png)
+
+### ⚡ Functionalities
+
+![Functionalities](screenshots/functionalities.png)
